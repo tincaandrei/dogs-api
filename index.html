@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Dogs</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header id="top-bar">
+      <h1 id="app-title">🐶 Dogs API</h1>
+      <!-- fav counter  -->
+      <div id="favorite-counter">Favorite images: 0/0</div>
+    </header>
+    <!-- Loading data  -->
+    <div id="loading-el">
+      <div id="spinning-el"></div>
+      <p>Loading data. Please wait…</p>
+    </div>
+    <!-- dog breeds list rendering -->
+
+    <!-- loading images -->
+    <div id="loading-img">
+      <div id="spinning-el"></div>
+      <p>Loading images. Please wait...</p>
+    </div>
+    <!-- show images -->
+    <div id="content">
+      <ul id="breed-menu"></ul>
+      <div id="grid-container">
+        <ul id="picture-grid"></ul>
+        <button id="load-more-btn">Load more</button>
+      </div>
+    </div>
+    <!-- jQuery import  + script file import-->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
